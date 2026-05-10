@@ -1,0 +1,20 @@
+
+> my-project@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.0 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://26.232.207.120:3000
+- Environments: .env
+✓ Ready in 316ms
+
+ GET /admin 200 in 259ms (next.js: 128ms, application-code: 131ms)
+ GET /api/admin/dashboard?date=2026-04-27&month=2026-04 200 in 1667ms (next.js: 87ms, application-code: 1580ms)
+ GET /admin 200 in 29ms (next.js: 2ms, application-code: 27ms)
+ GET /api/admin/dashboard?date=2026-04-27&month=2026-04 200 in 809ms (next.js: 3ms, application-code: 805ms)
+ POST /api/admin/tables 201 in 999ms (next.js: 27ms, application-code: 972ms)
+ PATCH /api/admin/layout 200 in 660ms (next.js: 27ms, application-code: 633ms)
+ GET /admin 200 in 27ms (next.js: 2ms, application-code: 24ms)
+ GET /api/admin/dashboard?date=2026-04-27&month=2026-04 200 in 810ms (next.js: 2ms, application-code: 808ms)
+ PATCH /api/admin/layout 200 in 1018ms (next.js: 3ms, application-code: 1016ms)
+[?25h

@@ -1,0 +1,155 @@
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - navigation [ref=e3]:
+      - generic [ref=e4]:
+        - link "Alma Bistró" [ref=e6] [cursor=pointer]:
+          - /url: /
+          - text: Alma
+          - generic [ref=e7]: Bistró
+        - generic [ref=e8]:
+          - link "Inicio" [ref=e10] [cursor=pointer]:
+            - /url: /
+            - text: Inicio
+          - link "Menú" [ref=e12] [cursor=pointer]:
+            - /url: /menu
+            - text: Menú
+          - link "Reservar" [ref=e14] [cursor=pointer]:
+            - /url: /reservas
+            - text: Reservar
+          - link "Sobre Nosotros" [ref=e16] [cursor=pointer]:
+            - /url: /nosotros
+            - text: Sobre Nosotros
+          - link "Admin" [ref=e18] [cursor=pointer]:
+            - /url: /admin
+            - text: Admin
+          - link "Reservar Mesa" [ref=e20] [cursor=pointer]:
+            - /url: /reservas
+  - main [ref=e21]:
+    - generic [ref=e23]:
+      - generic [ref=e84]:
+        - generic [ref=e85]: Alma Bistró · Admin
+        - generic [ref=e86]:
+          - generic [ref=e87]:
+            - heading "Operación visual de mesas y horarios" [level=1] [ref=e88]
+            - paragraph [ref=e89]: Vista simple del restaurante para mover mesas, guardar layout y ajustar una sola franja visible por día.
+          - paragraph [ref=e90]: "Fecha visible: domingo 26 de abril"
+      - generic [ref=e91]:
+        - tablist [ref=e92]:
+          - tab "Mesas" [selected] [ref=e93]
+          - tab "Horarios" [ref=e94]
+        - tabpanel "Mesas" [ref=e95]:
+          - generic [ref=e96]:
+            - generic [ref=e97]:
+              - generic [ref=e99]:
+                - paragraph [ref=e100]: Mesas totales
+                - paragraph [ref=e101]: "8"
+              - generic [ref=e103]:
+                - paragraph [ref=e104]: Disponibles
+                - paragraph [ref=e105]: "8"
+              - generic [ref=e107]:
+                - paragraph [ref=e108]: Ocupadas
+                - paragraph [ref=e109]: "0"
+              - generic [ref=e111]:
+                - paragraph [ref=e112]: Reservas del día
+                - paragraph [ref=e113]: "0"
+            - generic [ref=e115]:
+              - generic [ref=e116]:
+                - generic [ref=e117]:
+                  - generic [ref=e118]:
+                    - img
+                    - textbox [ref=e119]: 2026-04-26
+                  - textbox [ref=e120]: 19:30
+                  - generic [ref=e121]: Duración 90 min
+                  - button "Nueva zona" [ref=e122]
+                - generic [ref=e123]:
+                  - generic [ref=e124]:
+                    - button "Solo mesa exacta" [ref=e125]
+                    - button "Combinar adyacentes" [ref=e126]
+                  - button [ref=e127]:
+                    - img
+                  - generic [ref=e128]: 100%
+                  - button [ref=e129]:
+                    - img
+                  - button [ref=e130]:
+                    - img
+              - generic [ref=e131]:
+                - img [ref=e132]
+                - generic [ref=e135]: Zona actual
+                - combobox [ref=e136]
+            - generic [ref=e138]:
+              - button "Salir de edición" [active] [ref=e154]:
+                - img
+                - text: Salir de edición
+              - button "Mesa" [ref=e155]:
+                - img
+                - text: Mesa
+              - button "Pared" [ref=e156]:
+                - img
+                - text: Pared
+              - button "Eliminar" [disabled]:
+                - img
+                - text: Eliminar
+              - button "Guardar layout" [ref=e157]:
+                - img
+                - text: Guardar layout
+            - generic [ref=e150]:
+              - paragraph [ref=e151]: Seleccioná una mesa o pared
+              - paragraph [ref=e152]: Tocá un elemento del plano para ver sus detalles, reservas asociadas y controles de edición.
+  - contentinfo [ref=e24]:
+    - generic [ref=e26]:
+      - generic [ref=e27]:
+        - link "Alma Bistró" [ref=e28] [cursor=pointer]:
+          - /url: /
+          - text: Alma
+          - generic [ref=e29]: Bistró
+        - paragraph [ref=e30]: Donde cada plato cuenta una historia. Cocina contemporánea latinoamericana con toques mediterráneos en el corazón de Palermo.
+        - link "@almabistro.ba" [ref=e31] [cursor=pointer]:
+          - /url: https://instagram.com/almabistro.ba
+          - img [ref=e32]
+          - generic [ref=e35]: "@almabistro.ba"
+      - generic [ref=e36]:
+        - heading "Navegación" [level=4] [ref=e37]
+        - navigation [ref=e38]:
+          - link "Inicio" [ref=e39] [cursor=pointer]:
+            - /url: /
+          - link "Menú" [ref=e40] [cursor=pointer]:
+            - /url: /menu
+          - link "Reservar" [ref=e41] [cursor=pointer]:
+            - /url: /reservas
+          - link "Sobre Nosotros" [ref=e42] [cursor=pointer]:
+            - /url: /nosotros
+          - link "Admin" [ref=e43] [cursor=pointer]:
+            - /url: /admin
+      - generic [ref=e44]:
+        - heading "Contacto" [level=4] [ref=e45]
+        - generic [ref=e46]:
+          - generic [ref=e47]:
+            - img [ref=e48]
+            - generic [ref=e51]:
+              - paragraph [ref=e52]: Costa Rica 5801, Palermo Hollywood
+              - paragraph [ref=e53]: Buenos Aires, Argentina
+          - link "+54 11 4832-9876" [ref=e54] [cursor=pointer]:
+            - /url: tel:+54 11 4832-9876
+            - img [ref=e55]
+            - text: +54 11 4832-9876
+          - link "reservas@almabistro.com.ar" [ref=e57] [cursor=pointer]:
+            - /url: mailto:reservas@almabistro.com.ar
+            - img [ref=e58]
+            - text: reservas@almabistro.com.ar
+      - generic [ref=e61]:
+        - heading "Horarios" [level=4] [ref=e62]:
+          - img [ref=e63]
+          - text: Horarios
+        - generic [ref=e66]:
+          - paragraph [ref=e67]: "Mar - Jue: 19:30 - 00:00"
+          - paragraph [ref=e68]: "Vie - Sáb: 19:30 - 01:00"
+          - paragraph [ref=e69]: "Dom: 12:30 - 16:00 (Brunch)"
+          - paragraph [ref=e70]: Lunes cerrado
+    - generic [ref=e72]:
+      - paragraph [ref=e73]: © 2026 Alma Bistró. Todos los derechos reservados. Sitio creado para demostración.
+      - button "Volver arriba" [ref=e74]:
+        - text: Volver arriba
+        - img
+  - button "Open Next.js Dev Tools" [ref=e80] [cursor=pointer]:
+    - img [ref=e81]
+  - alert [ref=e153]

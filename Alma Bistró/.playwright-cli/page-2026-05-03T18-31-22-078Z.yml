@@ -1,0 +1,162 @@
+- generic [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e4]:
+      - generic [ref=e15]:
+        - generic [ref=e16]:
+          - generic [ref=e17]: Alma Bistro · Admin
+          - generic [ref=e18]:
+            - heading "Operación visual de mesas, horarios y reservas" [level=1] [ref=e19]
+            - paragraph [ref=e20]: Planner visual, horarios semanales simplificados y tablero operativo de reservas.
+        - paragraph [ref=e21]: "Fecha visible: domingo 3 de mayo"
+      - generic [ref=e22]:
+        - tablist [ref=e23]:
+          - tab "Mesas" [ref=e24]
+          - tab "Horarios" [ref=e25]
+          - tab "Reservas" [active] [selected] [ref=e26]
+        - tabpanel "Reservas" [ref=e208]:
+          - generic [ref=e209]:
+            - generic [ref=e210]:
+              - generic [ref=e211]:
+                - generic [ref=e213]: Ingresadas recientemente
+                - generic [ref=e214]:
+                  - button "Luciano Colombini Pendiente mar, 5 may 22:00 4 pax Mesa 2" [ref=e215]:
+                    - generic [ref=e216]:
+                      - generic [ref=e217]:
+                        - generic [ref=e218]:
+                          - paragraph [ref=e219]: Luciano Colombini
+                          - generic [ref=e220]: Pendiente
+                        - generic [ref=e221]:
+                          - generic [ref=e222]:
+                            - img [ref=e223]
+                            - text: mar, 5 may
+                          - generic [ref=e225]:
+                            - img [ref=e226]
+                            - text: 22:00
+                          - generic [ref=e229]:
+                            - img [ref=e230]
+                            - text: 4 pax
+                      - generic [ref=e236]:
+                        - img [ref=e237]
+                        - text: Mesa 2
+                  - button "Luciano Colombini Confirmada mar, 5 may 20:00 4 pax Mesa 2" [ref=e241]:
+                    - generic [ref=e242]:
+                      - generic [ref=e243]:
+                        - generic [ref=e244]:
+                          - paragraph [ref=e245]: Luciano Colombini
+                          - generic [ref=e246]: Confirmada
+                        - generic [ref=e247]:
+                          - generic [ref=e248]:
+                            - img [ref=e249]
+                            - text: mar, 5 may
+                          - generic [ref=e251]:
+                            - img [ref=e252]
+                            - text: 20:00
+                          - generic [ref=e255]:
+                            - img [ref=e256]
+                            - text: 4 pax
+                      - generic [ref=e262]:
+                        - img [ref=e263]
+                        - text: Mesa 2
+                  - button "QA Test Pendiente dom, 3 may 12:30 2 pax Mesa 1" [ref=e267]:
+                    - generic [ref=e268]:
+                      - generic [ref=e269]:
+                        - generic [ref=e270]:
+                          - paragraph [ref=e271]: QA Test
+                          - generic [ref=e272]: Pendiente
+                        - generic [ref=e273]:
+                          - generic [ref=e274]:
+                            - img [ref=e275]
+                            - text: dom, 3 may
+                          - generic [ref=e277]:
+                            - img [ref=e278]
+                            - text: 12:30
+                          - generic [ref=e281]:
+                            - img [ref=e282]
+                            - text: 2 pax
+                      - generic [ref=e288]:
+                        - img [ref=e289]
+                        - text: Mesa 1
+              - generic [ref=e293]:
+                - generic [ref=e295]: Próximas
+                - generic [ref=e296]:
+                  - button "Luciano Colombini Confirmada mar, 5 may 20:00 4 pax Mesa 2" [ref=e297]:
+                    - generic [ref=e298]:
+                      - generic [ref=e299]:
+                        - generic [ref=e300]:
+                          - paragraph [ref=e301]: Luciano Colombini
+                          - generic [ref=e302]: Confirmada
+                        - generic [ref=e303]:
+                          - generic [ref=e304]:
+                            - img [ref=e305]
+                            - text: mar, 5 may
+                          - generic [ref=e307]:
+                            - img [ref=e308]
+                            - text: 20:00
+                          - generic [ref=e311]:
+                            - img [ref=e312]
+                            - text: 4 pax
+                      - generic [ref=e318]:
+                        - img [ref=e319]
+                        - text: Mesa 2
+                  - button "Luciano Colombini Pendiente mar, 5 may 22:00 4 pax Mesa 2" [ref=e323]:
+                    - generic [ref=e324]:
+                      - generic [ref=e325]:
+                        - generic [ref=e326]:
+                          - paragraph [ref=e327]: Luciano Colombini
+                          - generic [ref=e328]: Pendiente
+                        - generic [ref=e329]:
+                          - generic [ref=e330]:
+                            - img [ref=e331]
+                            - text: mar, 5 may
+                          - generic [ref=e333]:
+                            - img [ref=e334]
+                            - text: 22:00
+                          - generic [ref=e337]:
+                            - img [ref=e338]
+                            - text: 4 pax
+                      - generic [ref=e344]:
+                        - img [ref=e345]
+                        - text: Mesa 2
+            - generic [ref=e350]:
+              - generic [ref=e351]:
+                - generic [ref=e352]:
+                  - generic [ref=e353]: Luciano Colombini
+                  - generic [ref=e354]: Pendiente
+                - generic [ref=e355]:
+                  - generic [ref=e356]:
+                    - img [ref=e357]
+                    - text: mar, 5 may
+                  - generic [ref=e359]:
+                    - img [ref=e360]
+                    - text: 22:00
+                  - generic [ref=e363]:
+                    - img [ref=e364]
+                    - text: 4 personas
+              - generic [ref=e369]:
+                - generic [ref=e370]:
+                  - paragraph [ref=e371]: Estado
+                  - combobox [ref=e372]:
+                    - generic: Pendiente
+                    - img
+                - generic [ref=e373]:
+                  - paragraph [ref=e374]: Mesas asignadas
+                  - generic [ref=e375]:
+                    - button "Mesa 2" [ref=e376]
+                    - button "Mesa 3" [ref=e377]
+                    - button "Mesa 4" [ref=e378]
+                    - button "Mesa 5" [ref=e379]
+                    - button "Mesa 6" [ref=e380]
+                    - button "Mesa 7" [ref=e381]
+                    - button "Mesa 8" [ref=e382]
+                  - paragraph [ref=e383]: Si necesitás más de una mesa, podés seleccionar varias.
+                - generic [ref=e384]:
+                  - paragraph [ref=e385]: Notas internas
+                  - textbox "Alergias, observaciones de servicio, cambios internos..." [ref=e386]
+                - generic [ref=e387]:
+                  - paragraph [ref=e388]: Contacto
+                  - paragraph [ref=e389]: luciano.colombini.2009@gmail.com
+                  - paragraph [ref=e390]: "+5491111111111"
+                - button "Guardar cambios" [ref=e391]
+  - button "Open Next.js Dev Tools" [ref=e10] [cursor=pointer]:
+    - img [ref=e11]
+  - alert [ref=e108]

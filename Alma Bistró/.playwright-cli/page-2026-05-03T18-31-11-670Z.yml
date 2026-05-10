@@ -1,0 +1,104 @@
+- generic [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e4]:
+      - generic [ref=e15]:
+        - generic [ref=e16]:
+          - generic [ref=e17]: Alma Bistro · Admin
+          - generic [ref=e18]:
+            - heading "Operación visual de mesas, horarios y reservas" [level=1] [ref=e19]
+            - paragraph [ref=e20]: Planner visual, horarios semanales simplificados y tablero operativo de reservas.
+        - paragraph [ref=e21]: "Fecha visible: domingo 3 de mayo"
+      - generic [ref=e22]:
+        - tablist [ref=e23]:
+          - tab "Mesas" [ref=e24]
+          - tab "Horarios" [active] [selected] [ref=e25]
+          - tab "Reservas" [ref=e26]
+        - tabpanel "Horarios" [ref=e109]:
+          - generic [ref=e110]:
+            - generic [ref=e112]:
+              - generic [ref=e113]:
+                - generic [ref=e114]: Horarios semanales
+                - paragraph [ref=e115]: Cada día puede estar cerrado o tener hasta dos franjas visibles. La última reserva se calcula sola según la duración general.
+              - button "Guardar horarios" [ref=e116]
+            - generic [ref=e118]:
+              - generic [ref=e119]:
+                - paragraph [ref=e120]: Duración general de la reserva
+                - paragraph [ref=e121]: Se aplica a todas las franjas y define cuándo se libera la mesa para el siguiente turno.
+              - generic [ref=e122]:
+                - img [ref=e123]
+                - spinbutton [ref=e126]: "120"
+                - generic [ref=e127]: min
+            - generic [ref=e130]:
+              - heading "Lunes Cerrado Cerrado" [level=3] [ref=e132]:
+                - button "Lunes Cerrado Cerrado" [ref=e133]:
+                  - generic [ref=e134]:
+                    - generic [ref=e135]:
+                      - heading "Lunes" [level=3] [ref=e136]
+                      - paragraph [ref=e137]: Cerrado
+                    - generic [ref=e138]:
+                      - generic [ref=e139]: Cerrado
+                      - img [ref=e140]
+                  - img
+              - heading "Martes 19:30–23:30 1 franja" [level=3] [ref=e143]:
+                - button "Martes 19:30–23:30 1 franja" [ref=e144]:
+                  - generic [ref=e145]:
+                    - generic [ref=e146]:
+                      - heading "Martes" [level=3] [ref=e147]
+                      - paragraph [ref=e148]: 19:30–23:30
+                    - generic [ref=e149]:
+                      - generic [ref=e150]: 1 franja
+                      - img [ref=e151]
+                  - img
+              - heading "Miércoles 19:30–23:30 1 franja" [level=3] [ref=e154]:
+                - button "Miércoles 19:30–23:30 1 franja" [ref=e155]:
+                  - generic [ref=e156]:
+                    - generic [ref=e157]:
+                      - heading "Miércoles" [level=3] [ref=e158]
+                      - paragraph [ref=e159]: 19:30–23:30
+                    - generic [ref=e160]:
+                      - generic [ref=e161]: 1 franja
+                      - img [ref=e162]
+                  - img
+              - heading "Jueves 19:30–23:30 1 franja" [level=3] [ref=e165]:
+                - button "Jueves 19:30–23:30 1 franja" [ref=e166]:
+                  - generic [ref=e167]:
+                    - generic [ref=e168]:
+                      - heading "Jueves" [level=3] [ref=e169]
+                      - paragraph [ref=e170]: 19:30–23:30
+                    - generic [ref=e171]:
+                      - generic [ref=e172]: 1 franja
+                      - img [ref=e173]
+                  - img
+              - heading "Viernes 19:30–23:59 1 franja" [level=3] [ref=e176]:
+                - button "Viernes 19:30–23:59 1 franja" [ref=e177]:
+                  - generic [ref=e178]:
+                    - generic [ref=e179]:
+                      - heading "Viernes" [level=3] [ref=e180]
+                      - paragraph [ref=e181]: 19:30–23:59
+                    - generic [ref=e182]:
+                      - generic [ref=e183]: 1 franja
+                      - img [ref=e184]
+                  - img
+              - heading "Sábado 19:30–23:59 1 franja" [level=3] [ref=e187]:
+                - button "Sábado 19:30–23:59 1 franja" [ref=e188]:
+                  - generic [ref=e189]:
+                    - generic [ref=e190]:
+                      - heading "Sábado" [level=3] [ref=e191]
+                      - paragraph [ref=e192]: 19:30–23:59
+                    - generic [ref=e193]:
+                      - generic [ref=e194]: 1 franja
+                      - img [ref=e195]
+                  - img
+              - heading "Domingo 12:30–16:00 1 franja" [level=3] [ref=e198]:
+                - button "Domingo 12:30–16:00 1 franja" [ref=e199]:
+                  - generic [ref=e200]:
+                    - generic [ref=e201]:
+                      - heading "Domingo" [level=3] [ref=e202]
+                      - paragraph [ref=e203]: 12:30–16:00
+                    - generic [ref=e204]:
+                      - generic [ref=e205]: 1 franja
+                      - img [ref=e206]
+                  - img
+  - button "Open Next.js Dev Tools" [ref=e10] [cursor=pointer]:
+    - img [ref=e11]
+  - alert [ref=e108]

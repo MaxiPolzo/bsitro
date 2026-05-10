@@ -1,0 +1,17 @@
+{
+    "exact_slot_available":  null,
+    "exact_create_status":  409,
+    "exact_create_error":  "slot_unavailable",
+    "adjacent_slot_available":  null,
+    "adjacent_create_status":  409,
+    "adjacent_create_error":  "slot_unavailable",
+    "temp_table_name":  "Mesa QA 6484",
+    "delete_with_future_status":  409,
+    "delete_with_future_error":  "table_has_future_reservations",
+    "delete_after_cancel_status":  200,
+    "block_create_status":  500,
+    "block_count_after_create":  1,
+    "block_delete_status":  200,
+    "block_count_after_delete":  1,
+    "restored_mode":  "adjacent_combination"
+}

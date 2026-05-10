@@ -1,0 +1,76 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e4]:
+      - generic [ref=e16]:
+        - generic [ref=e17]:
+          - generic [ref=e18]: Alma Bistro · Admin
+          - generic [ref=e19]:
+            - heading "Operacion visual de mesas y horarios" [level=1] [ref=e20]
+            - paragraph [ref=e21]: Planner de mesas con edicion directa, autosave al soltar y una sola franja visible por dia.
+        - paragraph [ref=e22]: "Fecha visible: lunes 27 de abril"
+      - generic [ref=e23]:
+        - tablist [ref=e24]:
+          - tab "Mesas" [selected] [ref=e25]
+          - tab "Horarios" [ref=e26]
+        - tabpanel "Mesas" [ref=e27]:
+          - generic [ref=e28]:
+            - generic [ref=e29]:
+              - generic [ref=e31]:
+                - paragraph [ref=e32]: Mesas totales
+                - paragraph [ref=e33]: "4"
+              - generic [ref=e35]:
+                - paragraph [ref=e36]: Disponibles
+                - paragraph [ref=e37]: "3"
+              - generic [ref=e39]:
+                - paragraph [ref=e40]: Ocupadas
+                - paragraph [ref=e41]: "0"
+              - generic [ref=e43]:
+                - paragraph [ref=e44]: Reservas del dia
+                - paragraph [ref=e45]: "0"
+              - generic [ref=e47]:
+                - generic [ref=e48]: Autosave al soltar
+                - generic [ref=e49]: 100%
+            - generic [ref=e51]:
+              - generic [ref=e52]:
+                - generic [ref=e53]:
+                  - generic [ref=e54]:
+                    - img
+                    - textbox [ref=e55]: 2026-04-27
+                  - textbox [ref=e56]: 19:30
+                  - generic [ref=e57]: Duracion 120 min
+                  - button "Nueva zona" [ref=e58]
+                - generic [ref=e59]:
+                  - generic [ref=e60]:
+                    - button "Solo mesa exacta" [ref=e61]
+                    - button "Combinar adyacentes" [ref=e62]
+                  - button [ref=e63]:
+                    - img
+                  - button [ref=e64]:
+                    - img
+                  - button [ref=e65]:
+                    - img
+              - generic [ref=e66]:
+                - img [ref=e67]
+                - generic [ref=e70]: Zona actual
+                - combobox [ref=e71]:
+                  - option "Sal�n principal"
+                  - option "Zona 2" [selected]
+            - generic [ref=e72]:
+              - generic [ref=e73]:
+                - generic [ref=e76]:
+                  - button "Editar layout" [ref=e77]:
+                    - img
+                    - text: Editar layout
+                  - generic [ref=e78]:
+                    - img [ref=e79]
+                    - text: Vista operativa
+                - generic [ref=e84]:
+                  - generic [ref=e85]: Libre
+                  - generic [ref=e87]: Ocupada / Reservada
+                - button "Mesa 4" [ref=e99]
+              - generic [ref=e96]:
+                - paragraph [ref=e97]: Selecciona una mesa o pared
+                - paragraph [ref=e98]: Toca un elemento del plano para ver sus detalles, reservas asociadas y controles de edicion.
+  - button "Open Next.js Dev Tools" [ref=e10] [cursor=pointer]:
+    - img [ref=e11]
+  - alert [ref=e14]

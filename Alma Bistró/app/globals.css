@@ -1,0 +1,150 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Warm Restaurant Palette */
+  --background: oklch(0.98 0.005 60);
+  --foreground: oklch(0.18 0.02 50);
+  --card: oklch(0.99 0.003 60);
+  --card-foreground: oklch(0.18 0.02 50);
+  --popover: oklch(0.99 0.003 60);
+  --popover-foreground: oklch(0.18 0.02 50);
+  --primary: oklch(0.55 0.12 45);
+  --primary-foreground: oklch(0.98 0.005 60);
+  --secondary: oklch(0.92 0.015 60);
+  --secondary-foreground: oklch(0.25 0.02 50);
+  --muted: oklch(0.94 0.01 60);
+  --muted-foreground: oklch(0.45 0.02 50);
+  --accent: oklch(0.55 0.12 45);
+  --accent-foreground: oklch(0.98 0.005 60);
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: oklch(0.98 0.005 60);
+  --border: oklch(0.88 0.015 55);
+  --input: oklch(0.88 0.015 55);
+  --ring: oklch(0.55 0.12 45);
+  --chart-1: oklch(0.55 0.12 45);
+  --chart-2: oklch(0.6 0.08 100);
+  --chart-3: oklch(0.45 0.1 30);
+  --chart-4: oklch(0.65 0.1 60);
+  --chart-5: oklch(0.5 0.08 80);
+  --radius: 0.75rem;
+  
+  /* Custom Restaurant Colors */
+  --espresso: oklch(0.18 0.02 50);
+  --charcoal: oklch(0.25 0.015 50);
+  --cream: oklch(0.96 0.01 65);
+  --ivory: oklch(0.98 0.005 60);
+  --sand: oklch(0.90 0.025 70);
+  --terracotta: oklch(0.55 0.12 45);
+  --copper: oklch(0.60 0.13 50);
+  --clay: oklch(0.50 0.10 40);
+  --olive: oklch(0.45 0.06 120);
+  --wine: oklch(0.35 0.12 15);
+}
+
+.dark {
+  --background: oklch(0.12 0.015 50);
+  --foreground: oklch(0.96 0.01 65);
+  --card: oklch(0.15 0.015 50);
+  --card-foreground: oklch(0.96 0.01 65);
+  --popover: oklch(0.15 0.015 50);
+  --popover-foreground: oklch(0.96 0.01 65);
+  --primary: oklch(0.65 0.13 50);
+  --primary-foreground: oklch(0.12 0.015 50);
+  --secondary: oklch(0.22 0.015 50);
+  --secondary-foreground: oklch(0.96 0.01 65);
+  --muted: oklch(0.22 0.015 50);
+  --muted-foreground: oklch(0.65 0.02 55);
+  --accent: oklch(0.65 0.13 50);
+  --accent-foreground: oklch(0.12 0.015 50);
+  --destructive: oklch(0.45 0.18 25);
+  --destructive-foreground: oklch(0.96 0.01 65);
+  --border: oklch(0.28 0.015 50);
+  --input: oklch(0.28 0.015 50);
+  --ring: oklch(0.65 0.13 50);
+}
+
+@theme inline {
+  --font-sans: 'DM Sans', system-ui, sans-serif;
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-mono: 'Geist Mono', monospace;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  
+  /* Restaurant Custom Colors */
+  --color-espresso: var(--espresso);
+  --color-charcoal: var(--charcoal);
+  --color-cream: var(--cream);
+  --color-ivory: var(--ivory);
+  --color-sand: var(--sand);
+  --color-terracotta: var(--terracotta);
+  --color-copper: var(--copper);
+  --color-clay: var(--clay);
+  --color-olive: var(--olive);
+  --color-wine: var(--wine);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--sand);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--terracotta);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--copper);
+}
+
+/* Selection */
+::selection {
+  background: oklch(0.55 0.12 45 / 0.3);
+  color: var(--espresso);
+}
